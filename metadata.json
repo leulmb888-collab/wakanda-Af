@@ -1,0 +1,7 @@
+{
+  "name": "Neon Gaming & WP Integration Hub",
+  "description": "A comprehensive simulation of a WordPress-integrated gaming platform powered by Neon PostgreSQL. Features real-time game simulations (Keno, Mines), a financial dashboard, and Ethiopian payment gateway integrations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
